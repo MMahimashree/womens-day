@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Women's Day</title>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<style>
+
+body{
+font-family: Arial;
+text-align:center;
+background: linear-gradient(135deg,#edc9ca,#fad0c4);
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:#333;
+overflow:hidden;
+}
+
+h1{
+font-size:40px;
+}
+
+p{
+font-size:20px;
+max-width:500px;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+font-size:18px;
+border:none;
+border-radius:25px;
+background:#ff4d6d;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+background:#e63950;
+}
+
+#compliment{
+margin-top:30px;
+font-size:24px;
+font-weight:bold;
+color:#4b0082;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🌸 Happy Women's Day 🌸</h1>
+
+<p>
+To all the amazing women — your strength, kindness and courage make the world better.
+Click below for a special message 💖
+</p>
+
+<button onclick="celebrate()">Click for Your Message 🎁</button>
+
+<div id="compliment"></div>
+
+<script>
+
+const compliments = [
+"Your strength and determination inspire everyone around you. Keep shining 💪",
+"The world becomes brighter because of your kindness and your smile 😊",
+"You have the power to achieve incredible things — never doubt yourself ✨",
+"Your dreams are valid and your journey matters. Keep moving forward 🌎",
+"You are stronger, smarter, and more capable than you think 🌸",
+"Your courage to keep going inspires people more than you realize 💖",
+"Never underestimate the impact of your voice, ideas, and confidence 🌟",
+"You are proof that determination and heart can change the world 💫",
+"Your presence brings positivity and strength to those around you 🌷",
+"Believe in yourself — amazing things are waiting for you ahead 🚀"
+];
+
+function celebrate(){
+
+const random = compliments[Math.floor(Math.random()*compliments.length)];
+document.getElementById("compliment").innerText = random;
+
+/* CONFETTI CELEBRATION */
+
+confetti({
+particleCount:120,
+spread:80,
+origin:{y:0.6}
+});
+
+}
+
+</script>
+
+</body>
+</html>
